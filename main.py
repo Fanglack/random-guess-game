@@ -5,7 +5,7 @@ import os
 import random
 import socketserver
 import sys
-import urllib.parse
+
 from http import HTTPStatus
 
 PORT = int(os.environ.get("PORT", 8080))
