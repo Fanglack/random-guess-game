@@ -80,7 +80,7 @@ class GameSession:
                 "message": f"System locked! The number was {self.secret_number}.",
             }
 
-        
+    direction = "higher" if self.secret_number > guess else "lower"
         return {
             "result": "continue",
             "direction": direction,
