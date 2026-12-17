@@ -2,9 +2,9 @@
 (function () {
   'use strict';
 
-  ---------------------------------------------------------------------------
-  WEB AUDIO API SYNTHESIZER (Retro-futuristic sound effects)
-  ---------------------------------------------------------------------------
+  // ---------------------------------------------------------------------------
+  // WEB AUDIO API SYNTHESIZER (Retro-futuristic sound effects)
+  // ---------------------------------------------------------------------------
   class SoundEngine {
     constructor() {
       this.enabled = true;
