@@ -11,7 +11,7 @@
       this.ctx = null;
     }
 
-     {
+     init(){
       if (!this.ctx && typeof AudioContext !== 'undefined') {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
         this.ctx = new AudioCtx();
