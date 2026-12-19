@@ -219,7 +219,7 @@ class GameHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         post_data = self.rfile.read(content_len) if content_len > 0 else b"{}"
 
         try:
-            
+           payload = json.loads(post_data.decode("utf-8")) if post_data else {} 
         except json.JSONDecodeError:
             self._send_json_response(
                 {"error": "Invalid JSON payload"}, HTTPStatus.BAD_REQUEST
