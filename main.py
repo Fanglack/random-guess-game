@@ -9,8 +9,6 @@ import sys
 
 from http import HTTPStatus
 
-PORT = int(os.environ.get("PORT", 8080))
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
 class GameSession:
