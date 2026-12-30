@@ -12,7 +12,7 @@ from http import HTTPStatus
 
 
 class GameSession:
-    """Manages game logic.
+    """Manages game logic."""
 
     def __init__(self, min_val=1, max_val=100, max_attempts=7):
         self.min_val = min_val
