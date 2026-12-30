@@ -6,10 +6,7 @@ import random
 import urllib.parse
 import socketserver
 import sys
-
 from http import HTTPStatus
-
-
 
 class GameSession:
     """Manages game logic."""
