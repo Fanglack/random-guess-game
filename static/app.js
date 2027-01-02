@@ -21,10 +21,7 @@
       }
     }
 
-    toggle() {
-      this.enabled = !this.enabled;
-      return this.enabled;
-    }
+   
 
     playTone(freq, type = 'sine', duration = 0.15, gainVal = 0.1) {
       if (!this.enabled) return;
