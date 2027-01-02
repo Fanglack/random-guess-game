@@ -49,13 +49,7 @@
       }
     }
 
-    playClick() {
-      this.playTone(800, 'triangle', 0.04, 0.08);
-    }
-
-    playStep() {
-      this.playTone(600, 'sine', 0.05, 0.06);
-    }
+    
 
     playLow() {
       if (!this.enabled) return;
